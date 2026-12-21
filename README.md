@@ -22,7 +22,7 @@ Tabulky jsou propojené přes dimenzi roků (`Dim_Rok`), která obsahuje i hiera
 
 - **Vizuály:** spojnicový graf, pruhový graf, karta, mapa, bodový graf, průřez (slicer)
 - **Interaktivita:** slicery, záložky, navigace mezi stránkami, odkaz na web
-- **Model:** propojení tří tabulek, hierarchie období → rok, kalkulovaný sloupec `dostupnost` a míry (`Prumerna_cena`, `Rust_ceny_YoY %`, `Max_dostupnost`)
+- **Model:** propojení tří tabulek, hierarchie období → rok, kalkulovaný sloupec `dostupnost` a míry (`Prumerna_cena`, `Max_dostupnost`)
 
 ## Soubory
 
